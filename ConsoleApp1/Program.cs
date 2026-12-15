@@ -1,5 +1,9 @@
 ﻿using System.Reflection;
 
+// color wali line 
+Console.BackgroundColor = ConsoleColor.DarkGray;
+Console.ForegroundColor = ConsoleColor.White;
+Console.Clear(); // poori screen is color ki ho jaati hai
 Console.WriteLine("___________________________________________________________________________________________________________________");
 Console.WriteLine("___________________________________________________________________________________________________________________");
 
